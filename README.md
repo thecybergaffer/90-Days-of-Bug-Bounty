@@ -4,7 +4,7 @@ About This Project
 
 This repository documents my 90-day practical journey into web application security and bug bounty hunting.
 
-The goal is to develop practical skills in identifying, understanding, testing, and reporting web application vulnerabilities through structured learning and authorised security labs.
+The goal is to develop practical skills in identifying, understanding, testing, and reporting web application vulnerabilities through structured learning and authorised security labs
 
 Learning Objectives
 
