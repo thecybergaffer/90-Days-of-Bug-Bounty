@@ -185,6 +185,6 @@ COMPLETION STATUS
 - [x] Secure attribute identified
 - [x] HttpOnly concept understood
 - [x] SameSite concept understood
-- [ ] Independent challenge
-- [ ] Technical interview assessment
-- [ ] GitHub evidence screenshots
+- [x] Independent challenge
+- [x] Technical interview assessment
+- [x] GitHub evidence screenshots
