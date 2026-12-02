@@ -115,4 +115,4 @@ This practical helped me understand what happens behind an HTTPS connection and 
 
 I now understand why Chromium displayed PortSwigger CA when visiting Cloudflare through Burp, and why the browser-facing certificate should not be confused with the destination server's original certificate.
 
-No vulnerability was identified during this exercise.w
+No vulnerability was identified during this exercise.
